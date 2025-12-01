@@ -5,8 +5,8 @@
 A robust and interactive Task Management application built with React. It features full **CRUD** functionality (Create, Read, Update, Delete) and uses **LocalStorage** to persist data, ensuring your tasks remain saved even after refreshing the page.
 
 ## 📸 Project Screenshot
+<img width="1440" height="858" alt="Screenshot 2025-12-01 at 7 21 48 PM" src="https://github.com/user-attachments/assets/996758fe-3c82-409c-a7c2-7c5e044bb657" />
 
-![App Screenshot](./preview.png)
 
 ## ✨ Features
 
@@ -23,4 +23,3 @@ A robust and interactive Task Management application built with React. It featur
 - **State Management:** React Context API (`useContext`, `createContext`)
 - **Styling:** [Tailwind CSS](https://tailwindcss.com/)
 - **Build Tool:** [Vite](https://vitejs.dev/)
-# TODO-REACT
